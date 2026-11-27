@@ -4,4 +4,4 @@ langchain-groq
 ddgs
 python-dotenv
 pytest
-http
+
