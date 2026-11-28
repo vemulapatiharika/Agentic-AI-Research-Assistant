@@ -15,13 +15,13 @@ def analyze_research(query: str, findings: str) -> str:
     if not findings.strip():
         raise ValueError("Research findings cannot be empty.")
 
-    api_key = os.getenv("Groq_API_Key")
+    api_key = os.getenv("GROQ_API_KEY")
 
     if not api_key:
-        raise ValueError("Groq_API_Key is missing from .env")
+        raise ValueError("GROQ_API_KEY is missing from .env")
 
     model = ChatGroq(
-        model=os.getenv("Groq_Model", "openai/gpt-oss-20b"),
+        model=os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
         api_key=api_key,
         temperature=0.2,
     )
